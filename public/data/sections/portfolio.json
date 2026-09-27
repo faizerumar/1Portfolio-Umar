@@ -192,7 +192,7 @@
                     "faIconColors": {"bg": "", "fill": ""},
                     "preview": {
                         "links": [
-                            {"href": "https://t.me/SPECTSMAN_bot", "tooltipString": "Open Telegram Bot", "faIcon": "fa-solid fa-link"}
+                            {"href": "https://t.me/SPECTSMAN_bot", "tooltipString": "Open_Telegram_Bot", "faIcon": "fa-solid fa-link"}
                         ],
                         "screenshots": [
 "images/pictures/t1.jpg"
@@ -207,9 +207,32 @@
                             "tags": ["Telegram", "AI", "Chatbot", "Groq API", "OpenAI"]
                         }
                     }
+                },
+                {
+                    "id": 7,
+                    "categoryId": "category_web",
+                    "img": "images/pictures/w1.jpg",
+                    "faIcon": "",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "preview": {
+                        "links": [
+                            {"href": "https://github.com/faizerumar/live-weather-app.git", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"},
+                            {"href": "https://live-weather-app-gules.vercel.app/", "tooltipString": " View_Live_Demo", "faIcon": "fa-solid fa-link"}
+                        ],
+                        "screenshots": [
+                            "images/pictures/wx.jpg"
+                        ],
+                        "screenshotsAspectRatio": "16:9"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Live Weather App",
+                            "text": "A <b>web application</b> that provides real-time weather information and forecasts.",
+                            "tags": ["Web Development", "Weather", "API Integration"]
+                        }
+                    }
                 }
-                
-                
+
             ]
         }
     ]

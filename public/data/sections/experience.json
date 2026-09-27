@@ -30,7 +30,7 @@
                     "dateEnd": {"now": true},
                     "locales": {
                         "en": {
-                            "title": "{{Survey Enumerator}} ",
+                            "title": "{{Survey}} Enumerator",
                             "province": "Badulla",
                             "country": "Sri Lanka",
                             "institution": "KFHI Sri Lanka",

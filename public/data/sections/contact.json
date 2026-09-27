@@ -19,18 +19,18 @@
                 "order_items_sort": "asc"
             },
             "locales": {
-                "en": {"title": "Download Resume"}
+                "en": {"title": "Download my Resume"}
             },
             "items": [
                 {
                     "id": 1,
                     "faIcon": "fa-solid fa-file-arrow-down",
                     "faIconColors": { "bg": "", "fill": "" },
-                    "label": "Download Resume",
+                    "label": "Download",
                     "link": {"href": "documents/UMAR_RESUME_SE.pdf", "tooltipString": "download_resume", "metadata": {"download": true}},
                     "copyToClipboardButton": false,
                     "locales": {
-                        "en": {"title": "Download Resume", "label": "Download Resume"}
+                        "en": {"title": "Resume ", "label": "Download Resume"}
                     }
                 }
             ]
@@ -44,7 +44,7 @@
                 "order_items_sort": "asc"
             },
             "locales": {
-                "en": {"title": " choose what you {{prefer}}..."}
+                "en": {"title": " choose what you {{prefer}} to connect..."}
             },
             "items": [
                 {

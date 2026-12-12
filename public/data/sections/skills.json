@@ -37,20 +37,6 @@
                 {
                     "id": 2,
                     "img": "",
-                    "faIcon": "fa-solid fa-database",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "date": {"year": null, "month": null},
-                    "link": {"href": "", "tooltipString": ""},
-                    "locales": {
-                        "en": {
-                            "title": "{{Database}} management",
-                            "text": "I can handle your data effectively and efficiently!"
-                        }
-                    }
-                },
-                {
-                    "id": 3,
-                    "img": "",
                     "faIcon": "fa-solid fa-mobile-screen-button",
                     "faIconColors": {"bg": "", "fill": ""},
                     "date": {"year": null, "month": null},
@@ -63,7 +49,63 @@
                     }
                 },
                 {
+                    "id": 3,
+                    "img": "",
+                    "faIcon": "fa-solid fa-cloud",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "date": {"year": null, "month": null},
+                    "link": {"href": "", "tooltipString": ""},
+                    "locales": {
+                        "en": {
+                            "title": "{{System}} administration",
+                            "text": "I can manage your servers and cloud infrastructure!"
+                        }
+                    }
+                },        
+                {
                     "id": 4,
+                    "img": "",
+                    "faIcon": "fa-solid fa-lock",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "date": {"year": null, "month": null},
+                    "link": {"href": "", "tooltipString": ""},
+                    "locales": {
+                        "en": {
+                            "title": "Information {{Security}}",
+                            "text": "Security is my middle name!"
+                        }
+                    }
+                },           
+                {
+                    "id": 5,
+                    "img": "",
+                    "faIcon": "fa-solid fa-gear",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "date": {"year": null, "month": null},
+                    "link": {"href": "", "tooltipString": ""},
+                    "locales": {
+                        "en": {
+                            "title": "{{DevOps}}",
+                            "text": "I can manage your infrastructure and deployment pipelines!"
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "img": "",
+                    "faIcon": "fa-solid fa-robot",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "date": {"year": null, "month": null},
+                    "link": {"href": "", "tooltipString": ""},
+                    "locales": {
+                        "en": {
+                            "title": "{{AI}} & {{ML}}",
+                            "text": "I can build AI and ML models!"
+                        }
+                    }
+                },
+                {
+                    "id": 7,
                     "img": "",
                     "faIcon": "fa-solid fa-window-restore",
                     "faIconColors": {"bg": "", "fill": ""},
@@ -77,19 +119,20 @@
                     }
                 },
                 {
-                    "id": 5,
+                    "id": 2,
                     "img": "",
-                    "faIcon": "fa-solid fa-lock",
+                    "faIcon": "fa-solid fa-database",
                     "faIconColors": {"bg": "", "fill": ""},
                     "date": {"year": null, "month": null},
                     "link": {"href": "", "tooltipString": ""},
                     "locales": {
                         "en": {
-                            "title": "Information {{Security}}",
-                            "text": "Security is my middle name!"
+                            "title": "{{Database}} management",
+                            "text": "I can handle your data effectively and efficiently!"
                         }
                     }
                 }
+                
             ]
         },
 
@@ -163,7 +206,7 @@
                     "faIcon": "fa-solid fa-database",
                     "faIconColors": {"bg": "", "fill": "#4479A1"},
                     "date": {"year": 2022, "month": 10},
-                    "percentage": 90,
+                    "percentage": 80,
                     "locales": {
                         "en": {
                             "title": "MySQL",
@@ -241,15 +284,6 @@
                             "title": "Python",
                             "text": "Data analysis and machine learning with Python.",
                             "level": ""
-                        },
-                        "es": {
-                            "text": "Análisis de datos y aprendizaje automático con Python."
-                        },
-                        "fr": {
-                            "text": "Analyse de données et apprentissage automatique avec Python."
-                        },
-                        "ko": {
-                            "text": "Python을 사용한 데이터 분석 및 기계 학습."
                         }
                     }
                 },
@@ -295,15 +329,21 @@
                             "title": "Git",
                             "text": "Complete understanding of Git for version control and collaboration.",
                             "level": ""
-                        },
-                        "es": {
-                            "text": "Comprensión completa de Git para control de versiones y colaboración."
-                        },
-                        "fr": {
-                            "text": "Compréhension complète de Git pour le contrôle de version et la collaboration."
-                        },
-                        "ko": {
-                            "text": "버전 관리 및 협업을 위한 Git에 대한 완전한 이해."
+                        }
+                    }
+                },
+                {
+                    "id": 11,
+                    "img": "",
+                    "faIcon": "fa-brands fa-laravel",
+                    "faIconColors": {"bg": "", "fill": "#47A248"},
+                    "date": {"year": 2026, "month": 10},
+                    "percentage": 85,
+                    "locales": {
+                        "en": {
+                            "title": "Laravel",
+                            "text": "Strong understanding of laravel and its ecosystem",
+                            "level": ""
                         }
                     }
                 }

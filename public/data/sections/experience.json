@@ -23,7 +23,7 @@
                 
                 {
                     "id": 4,
-                    "img": "images/pictures/kfhi.jpg",
+                    "img": "images/pictures/kfhi2.jpg",
                     "faIcon": "fa-solid fa-code",
                     "faIconColors": {"bg": "#111", "fill": "#EEE"},
                     "dateStart": {"year": 2022, "month": 12},
@@ -92,7 +92,7 @@
                 },
                 {
                     "id": 5,
-                    "img": "images/pictures/kfhi.jpg",
+                    "img": "images/pictures/kfhi2.jpg",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "dateStart": {"year": 2026, "month": 10},

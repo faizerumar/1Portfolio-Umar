@@ -231,7 +231,36 @@
                             "tags": ["Web Development", "Weather", "API Integration"]
                         }
                     }
+                },
+                {
+                    "id": 7,
+                    "categoryId": "category_web",
+                    "img": "images/pictures/qr.jpeg",
+                    "faIcon": "",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "preview": {
+                        "links": [
+                            {"href": "https://github.com/faizerumar/QR-Scanning-and-Activity-Management-system.git", "tooltipString": "Open_Repository", "faIcon": "fa-solid fa-link"}
+                        ],
+                        "screenshots": [
+
+                            "images/pictures/volley1.jpg",
+                            "images/pictures/volley2.jpg",
+                            "images/pictures/volley3.jpg",
+                            "images/pictures/volley4.jpg"
+                        ],
+                        "screenshotsAspectRatio": "16:9"
+                        
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Volleyball QR and Activity Mangement system",
+                            "text": "A <b>QR management system</b> built by the <b>Laravel php</b> and <b>Mysql</b>.",
+                            "tags": ["Laravel", "MySQL","PHP 8.2", "Tailwind CSS 4 and Vite", "JavaScript","Maatwebsite/Laravel Excel for Excel","DomPDF for division QR PDF generation", "BaconQrCode for SVG QR-code generation" ]
+                        }
+                    }
                 }
+
 
             ]
         }

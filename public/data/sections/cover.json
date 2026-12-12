@@ -62,9 +62,9 @@
             "items": [
                 {
                     "id": 1,
-                    "img": "images/pictures/10.png",
+                    "img": "images/pictures/101.png",
                     "faIcon": "",
-                    "faIconColors": {"bg": "", "fill": ""},
+                    "faIconColors": {"bg": "", "fit": ""},
                     "locales": {
                         "en": {
                             "text": "<p>I’m a {{designer}} and a {{developer}} with [[over 3 years]] of experience, specializing in Software Development & Projects leveraged with AI as well. I also have hands-on experience with <b>Java, Python, C#, Laravel, React JS</b>, and <b>PHP</b> in MAIN production environments.</p><p>This diverse background gives me the flexibility to adapt to a wide range of project needs, whether it's building scalable APIs, optimizing system performance, or contributing to Software solutions.</p><p>I look forward to collaborating [[with you!]]</p>"
@@ -90,12 +90,12 @@
                     "id": 1,
                     "label": "Dulmina Hasith",
                     "link": {"href": "https://linkedin.com", "tooltipString": "open_website"},
-                    "img": "images/pictures/testimonial-person-male-2.png",
+                   
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "locales": {
                         "en": {
-                            "title": "[[Cyber Security engineering]] intern",
+                            "title": "[[Systems Engineering]] intern",
                             "text": "Working with Umar was a truly [[transformative experience]]. His outstanding programming skills and collaborative spirit not only elevated the quality of our project but also brought a renewed sense of motivation and purpose to us."
                         }
                     }
@@ -104,7 +104,7 @@
                     "id": 2,
                     "label": "Azeem Mohomed",
                     "link": {"href": "https://github.com", "tooltipString": "open_website"},
-                    "img": "images/pictures/testimonial-person-male-1.png",
+                    
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "locales": {
@@ -118,7 +118,7 @@
                     "id": 3,
                     "label": "Madushan Samayasivam",
                      "link": {"href": "https://github.com", "tooltipString": "open_website"},
-                    "img": "images/pictures/testimonial-person-male-2.png",
+                    "img": "",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "locales": {
@@ -132,8 +132,8 @@
                     "id": 4,
                     "label": "Harsha Madumalka",
                     "link": {"href": "https://dribbble.com", "tooltipString": "open_website"},
-                    "img": "images/pictures/testimonial-person-male-1.png",
-                    "faIcon": "",
+                   
+
                     "faIconColors": {"bg": "", "fill": ""},
                     "locales": {
                         "en": {

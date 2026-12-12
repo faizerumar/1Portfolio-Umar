@@ -56,7 +56,7 @@ div.article-text-avatar-view-wrapper {
 
 div.article-text-avatar-view {
     height: 100%;
-    width: 100%;
+    
     background-color: transparent;
     font-size: calc(var(--avatar-size) / 1.75);
     @include media-breakpoint-down($column-breakpoint) {

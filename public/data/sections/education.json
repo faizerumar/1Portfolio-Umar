@@ -73,6 +73,31 @@
                         
                         }
                     }
+                },
+                {
+                    "id": 4,
+                    "img": "images/pictures/zict.jpeg",
+                    "faIcon": "",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "dateStart": {"year": 2020, "month": 1},
+                    "dateEnd": {"year": 2020, "month": 6},
+                    "locales": {
+                        "en": {
+                            "title": "Certificate Courses in {{Web Designing}} & {{Graphic Design}}",
+                            "province": "",
+                            "country": "Sri Lanka",
+                            "institution": "Zonal ICT Center, Badulla",
+                            "text": "Successfully completed the <b>Certificates in Web Designing & Graphic Design ,<br> From the training periods I gained real-world applications biulding & programming skills ,<br>Mainly based in:",
+                            "list": [
+                                "Responsive web development",
+                                "Database Management",
+                                "clean UI designing",
+                                "professional graphic designing",
+                                "professional logo designing"
+                            ]
+                                 
+                        }
+                    }
                 }
             ]
         }

@@ -25,7 +25,7 @@
             "items": [
                 {
                     "id": 1,
-                    "img": "",
+                    "img": "images/pictures/zict.jpeg",
                     "faIcon": "fa-solid fa-certificate",
                     "faIconColors": {"bg": "#326CE5", "fill": "#EEE"},
                     "date": {"year": 2020, "month": 9},
@@ -40,7 +40,7 @@
                 
                 {
                     "id": 2,
-                    "img": "",
+                    "img": "images/pictures/zict.jpeg",
                     "faIcon": "fa-solid fa-certificate",
                     "faIconColors": {"bg": "#326CE5", "fill": "#EEE"},
                     "date": {"year": 2020, "month": 9},

@@ -89,7 +89,27 @@
                             "tags": ["JavaScript", "React", "NodeJS", "PHP", "REST APIs", "Docker"]
                         }
                     }
+                },
+                {
+                    "id": 4,
+                    "img": "images/pictures/kfhi.jpg",
+                    "faIcon": "",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "dateStart": {"year": 2026, "month": 10},
+                    "dateEnd": {"now": true},
+                    "locales": {
+                        "en": {
+                            "title": "{{Fullstack}} Developer",
+                            "province": "Badulla",
+                            "country": "Sri Lanka",
+                            "institution": "KFHI Sri Lanka",
+                            "text": "Developed and maintained [[scalable Frontend & backend systems]] for various organizational needs, optimizing database performance and implementing RESTful APIs to improve application functionality.",
+                            "list": ["Child manangement system", "system administartion", ],
+                            "tags": ["WordPress", "PHP", "MySQL", "elementor", "WooCommerce"]
+                        }
+                    }
                 }
+
             ]
         }
     ]

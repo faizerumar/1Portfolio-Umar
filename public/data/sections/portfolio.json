@@ -243,11 +243,10 @@
                             {"href": "https://github.com/faizerumar/QR-Scanning-and-Activity-Management-system.git", "tooltipString": "Open_Repository", "faIcon": "fa-solid fa-link"}
                         ],
                         "screenshots": [
-
-                            "images/pictures/volley1.jpg",
-                            "images/pictures/volley2.jpg",
-                            "images/pictures/volley3.jpg",
-                            "images/pictures/volley4.jpg"
+                            "images/pictures/volley1.png",
+                            "images/pictures/volley2.png",
+                            "images/pictures/volley3.png",
+                            "images/pictures/volley4.png"
                         ],
                         "screenshotsAspectRatio": "16:9"
                         

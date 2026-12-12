@@ -6,25 +6,8 @@
                 "title_short_nav": "Achievements",
                 "title_long_prefix": "Here are my",
                 "title_long": "Career {{Achievements}}"
-            },
-            "es": {
-                "title_short": "Logros",
-                "title_short_nav": "Logros",
-                "title_long_prefix": "Aquí están mis",
-                "title_long": "{{Logros}} Profesionales"
-            },
-            "fr": {
-                "title_short": "Réalis",
-                "title_short_nav": "Réalisations",
-                "title_long_prefix": "Voici",
-                "title_long": "Mes {{Réalisations}}"
-            },
-            "ko": {
-                "title_short": "경력 성과",
-                "title_short_nav": "경력 성과",
-                "title_long_prefix": "다음은",
-                "title_long": "{{경력 성과}}입니다"
             }
+            
         }
     },
 
@@ -79,7 +62,7 @@
                     "locales": {
                         "en": {
                             "title": " {{Assosiation of Accounting Technicians }}level 1",
-                            "text": "Assosiation of Accounting Technicians (AAT) <br> <b> Credentials ID: 3494141 </b>"
+                            "text": "Assosiation of Accounting Technicians <b>(AAT)</b> <br> <b> Credentials ID: 3494141 </b>"
                         }
                     }
                 },
@@ -110,6 +93,20 @@
                         "en": {
                             "title": " {{Python}} for Beginners",
                             "text": "University of Moratuwa<br> <b> Credentials ID: gGXCiG0kAf </b>"
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "img": "images/pictures/learn.png",
+                    "faIcon": "fa-brands fa-AI",
+                    "faIconColors": {"bg": "#007396", "fill": "#EEE"},
+                    "date": {"year": 2023, "month": 11},
+                    "link": {"href": "https://www.linkedin.com/in/faizer-umar ", "tooltipString": "see_certification"},
+                    "locales": {
+                        "en": {
+                            "title": "{{Artificial Intelligence}} Fundamentals",
+                            "text": "Lanka Education and Research Network <b>(LEARN)</b> <br>This program is funded by AVPN through the Al Opportunity Fund: Asia Pacific, and supported by Google.org, the Asian Development Bank, and the Bill & Melinda Gates Foundation."
                         }
                     }
                 }

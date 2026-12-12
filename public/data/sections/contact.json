@@ -102,7 +102,7 @@
                     "faIcon": "fa-brands fa-instagram",
                     "faIconColors": { "bg": "", "fill": "" },
                     "label": "@umar_faizer",
-                    "link": {"href": "https://instagram.com/umar_faizer", "tooltipString": "open_website"},
+                    "link": {"href": "https://www.instagram.com/umar_faizer?avpt=dzFnZWI1NnV0aTZq", "tooltipString": "open_website"},
                     "copyToClipboardButton": true,
                     "locales": {
                         "en": {"title": "Instagram"},

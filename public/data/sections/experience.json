@@ -104,8 +104,8 @@
                             "country": "Sri Lanka",
                             "institution": "KFHI Sri Lanka",
                             "text": "Developed and maintained [[scalable Frontend & backend systems]] for various organizational needs, optimizing database performance and implementing RESTful APIs to improve application functionality.",
-                            "list": ["Built a Child manangement system for the KFHI","Hosted the system", "Managed the cpanel after hosting the system", "Hosting the system using paid hosting services", "Optimized database performance with MySQL", "Building services with Laravel, Visual Studio Code, and GitHub", "Built a QR management system for the organization"],
-                            "tags": ["Laravel", "PHP", "MySQL", "GIT", "REST APIs","xampp"]
+                            "list": ["Built a Child manangement system for the KFHI","Hosted the system using paid hosting services", "Managed the cpanel after hosting the child management system", "Optimized database performance with MySQL", "Built services with Laravel, Visual Studio Code, and GitHub", "Built a QR management system for the organization's volleyball tournament to mark attendance, give lunch and refreshments for both players and their guardians."],
+                            "tags": ["Laravel", "PHP", "MySQL", "GIT", "REST APIs", "Tailwind CSS", "vite", "JavaScript", "HTML", "CSS"]
                         }
                     }
                 }

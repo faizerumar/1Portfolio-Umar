@@ -104,7 +104,7 @@
                             "country": "Sri Lanka",
                             "institution": "KFHI Sri Lanka",
                             "text": "Developed and maintained [[scalable Frontend & backend systems]] for various organizational needs, optimizing database performance and implementing RESTful APIs to improve application functionality.",
-                            "list": ["Child manangement system", "system administartion", ],
+                            "list": ["Child manangement system", "system administartion" ],
                             "tags": ["WordPress", "PHP", "MySQL", "elementor", "WooCommerce"]
                         }
                     }

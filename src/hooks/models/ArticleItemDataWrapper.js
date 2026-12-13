@@ -119,6 +119,7 @@ export default class ArticleItemDataWrapper {
             institution: language.getTranslation(locales, "institution", null),
             level: language.getTranslation(locales, "level", null),
             list: language.getTranslation(locales, "list", null),
+            listGroups: language.getTranslation(locales, "listGroups", null),
             province: language.getTranslation(locales, "province", null),
             tags: language.getTranslation(locales, "tags", []),
             text: language.getTranslation(locales, "text", null),
@@ -129,6 +130,15 @@ export default class ArticleItemDataWrapper {
             translations.list = translations.list.map(item => {
                 return language.parseJsonText(item)
             })
+        }
+
+        if(translations.listGroups && Array.isArray(translations.listGroups)) {
+            translations.listGroups = translations.listGroups.map(group => ({
+                title: language.parseJsonText(group.title),
+                list: Array.isArray(group.list)
+                    ? group.list.map(item => language.parseJsonText(item))
+                    : []
+            }))
         }
 
         return translations

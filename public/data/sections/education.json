@@ -87,13 +87,16 @@
                             "province": "",
                             "country": "Sri Lanka",
                             "institution": "Zonal ICT Center, Badulla",
-                            "text": "Successfully completed the <b>Certificates in Web Designing & Graphic Design ,<br> From the training periods I gained real-world applications biulding & programming skills ,<br>Mainly based in:",
+                            "text": "Successfully completed the <b>Certificate courses in Web Designing & Graphic Design</b>,<br> From the 6 month training periods I gained real-world applications building & programming skills and proffesional graphic designing works & logo designing works ,<br>Mainly based in:",
                             "list": [
                                 "Responsive web development",
                                 "Database Management",
                                 "clean UI designing",
                                 "professional graphic designing",
                                 "professional logo designing"
+                            ],
+                            "tags": [
+                                "web development", "logo design", "graphic design", "Database Management"
                             ]
                                  
                         }

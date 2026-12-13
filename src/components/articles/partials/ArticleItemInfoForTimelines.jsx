@@ -125,7 +125,28 @@ function ArticleItemInfoForTimelinesBody({ itemWrapper, className = "" }) {
             <div className={`article-timeline-item-info-for-timelines-body-text ${textClass}`}
                  dangerouslySetInnerHTML={{__html: itemWrapper.locales.text}}/>
 
-            {itemWrapper.locales.list && itemWrapper.locales.list.length > 0 && (
+            {itemWrapper.locales.listGroups && itemWrapper.locales.listGroups.length > 0 ? (
+                <div className={`article-timeline-item-info-for-timelines-body-list-groups ${textClass}`}>
+                    {itemWrapper.locales.listGroups.map((group, groupKey) => (
+                        <div className={`article-timeline-item-info-for-timelines-body-list-group`}
+                             key={groupKey}>
+                            {group.title && (
+                                <h6 className={`article-timeline-item-info-for-timelines-body-list-group-title`}
+                                    dangerouslySetInnerHTML={{__html: group.title}}/>
+                            )}
+                            {group.list.length > 0 && (
+                                <ul className={`article-timeline-item-info-for-timelines-body-list list-mobile-small-padding`}>
+                                    {group.list.map((item, key) => (
+                                        <li className={`article-timeline-item-info-for-timelines-body-list-item`}
+                                            key={key}
+                                            dangerouslySetInnerHTML={{__html: item}}/>
+                                    ))}
+                                </ul>
+                            )}
+                        </div>
+                    ))}
+                </div>
+            ) : itemWrapper.locales.list && itemWrapper.locales.list.length > 0 && (
                 <ul className={`article-timeline-item-info-for-timelines-body-list list-mobile-small-padding ${textClass}`}>
                     {itemWrapper.locales.list.map((item, key) => (
                         <li className={`article-timeline-item-info-for-timelines-body-list-item`}

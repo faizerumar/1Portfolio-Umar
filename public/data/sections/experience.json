@@ -99,13 +99,34 @@
                     "dateEnd": {"now": true},
                     "locales": {
                         "en": {
-                            "title": "{{Fullstack}} Developer",
+                            "title": "{{Fullstack}} Developer Intern",
                             "province": "Badulla",
                             "country": "Sri Lanka",
-                            "institution": "KFHI Sri Lanka",
-                            "text": "Developed and maintained [[scalable Frontend & backend systems]] for various organizational needs, optimizing database performance and implementing RESTful APIs to improve application functionality.",
-                            "list": ["Built a Child manangement system for the KFHI","Hosted the system using paid hosting services", "Managed the cpanel after hosting the child management system", "Optimized database performance with MySQL", "Built services with Laravel, Visual Studio Code, and GitHub", "Built a QR management system for the organization's volleyball tournament to mark attendance, give lunch and refreshments for both players and their guardians."],
-                            "tags": ["Laravel", "PHP", "MySQL", "GIT", "REST APIs", "Tailwind CSS", "vite", "JavaScript", "HTML", "CSS"]
+                            "institution": "Korean Friends Of Hope - [[KFHI]] Sri Lanka (NGO) ",
+                            "text": "Developed and maintained [[scalable Software systems]] for various organizational needs, including a child management system and a QR management system for events, ensuring efficient data handling and user-friendly interfaces.",
+                            "list": [],
+                            "listGroups": [
+                                {
+                                    "title": "1. KFHI Child Management System",
+                                    "list": [
+                                        "Built a role-based child management system for the KFHI organization",
+                                        "Created dashboards for each officers to manage their respective tasks",
+                                        "Controlled and managed the Git repository for the system",
+                                        "Hosted the system using paid hosting services and pushed the project folders and databases to the server",
+                                        "Managed Git version control and cPanel after deployment of the system",
+                                        "Built the system using Laravel, Visual Studio Code, and GitHub"
+                                    ]
+                                },
+                                {
+                                    "title": "2. KFHI QR Management System",
+                                    "list": [
+                                        "Built a QR management system for the organization's volleyball tournament",
+                                        "Used QR codes to mark attendance and distribute lunch and refreshments",
+                                        "Managed meal and refreshment records for players and their guardians"
+                                    ]
+                                }
+                            ],
+                            "tags": ["Laravel", "PHP", "MySQL", "GIT", "REST APIs", "Tailwind CSS", "vite", "JavaScript", "HTML"]
                         }
                     }
                 }

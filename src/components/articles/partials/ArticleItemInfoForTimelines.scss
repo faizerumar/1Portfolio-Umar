@@ -82,6 +82,26 @@ ul.article-timeline-item-info-for-timelines-body-list {
     margin-top: 8px;
 }
 
+div.article-timeline-item-info-for-timelines-body-list-groups {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 8px;
+}
+
+h6.article-timeline-item-info-for-timelines-body-list-group-title {
+    font-size: inherit;
+    font-weight: bold;
+    margin: 0 0 4px;
+}
+
+div.article-timeline-item-info-for-timelines-body-list-group {
+    ul.article-timeline-item-info-for-timelines-body-list {
+        margin-top: 4px;
+        margin-bottom: 0;
+    }
+}
+
 /** -------------- FOOTER -------------- **/
 div.article-timeline-item-info-for-timelines-tags-footer {
     display: flex;

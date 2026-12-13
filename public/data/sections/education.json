@@ -30,7 +30,7 @@
                     "dateEnd": {"year": 2022, "month": 8},
                     "locales": {
                         "en": {
-                            "title": "Advanced level & Ordinary level Examinations",
+                            "title": "{{Advanced level}} & {{Ordinary level}} Examinations",
                             "province": "",
                             "country": "Sri Lanka",
                             "institution": "Dharmadutha college, Badulla",

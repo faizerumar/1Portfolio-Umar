@@ -147,10 +147,8 @@
             "id": 2,
             "component": "ArticleThread",
             "locales": {
-                "en": { "title": "Quick {{Facts}}" },
-                "es": { "title": "Feed de {{Noticias}}" },
-                "fr": { "title": "Fil d'{{Actualités}}" },
-                "ko": { "title": "{{뉴스}} 피드" }
+                "en": { "title": "Quick {{Facts}}" }
+                
             },
             "settings": {
                 "max_rows_collapse_threshold": 3,
@@ -158,29 +156,53 @@
                 "order_items_sort": "desc"
             },
             "items": [
+
                 {
                     "id": 1,
                     "date": {"year": 2028,"month": 1},
                     "preview": {
-                        "links": [],
+                        "links": [{ "href": "http://uom.lk/courses/bachelor-information-technology", "tooltipString": "open_website", "faIcon": "fa-brands fa-medium" }],
                         "screenshots": [],
                         "screenshotsAspectRatio": "",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "Looking Forward for a {{Topup Degree }} BIT at University of Moratuwa ",
+                            "title": "Looking Forward to pursue a {{Topup Degree }} BIT at University of Moratuwa ",
                             "province": "Western Province",
-                            "country": "SriLanka",
+                            "country": "Sri Lanka",
                             "institution": "",
-                            "text": " I am looking forward to pursuing a <b>Topup Degree</b> Program after completing my internship at HNDIT. This program will allow me to further enhance my skills and knowledge in the field of technology and prepare me for future career opportunities."
+                            "text": " I am looking forward to pursuing a <b>Topup Degree</b> Program after completing my <b>internship</b> at HNDIT. This program will allow me to further enhance my skills and knowledge in the field of technology and prepare me for future career opportunities."
+                            
+                        }
+                    }
+                },
+
+                {
+                    "id": 2,
+                    "date": {"year": 2026,"month": 10},
+                    "preview": {
+                        "links": [    {"href": " https://github.com/faizerumar", "tooltipString": "open_website", "faIcon": "fa-brands fa-medium"}],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Continuing my 6 month {{Internship}} / Industrial Training of Higher National Diploma in Information Technology at KFHI Sri Lanka",
+                            "province": "Uva Province",
+                            "country": "SriLanka",
+                            "institution": "KFHI Sri Lanka",
+                            "text": "I am currently working as a <b>Fullstack Developer Intern</b> at KFHI Sri Lanka, where I am gaining valuable experience in developing and maintaining web applications. This internship allows me to apply my skills in a real-world setting and contribute to meaningful projects that have a positive impact on the community.",
+                            "list": ["check out my GitHub profile for the latest project updates i've done during this internship period."]
                         }
                     }
                 },
                 
+                
                 {
                     "id": 3,
-                    "date": {"year": 2026, "month": 9},
+                    "date ": {"year": 2026, "month": 9},
                     "preview": {
                         "links": [
                             {"href": " https://github.com/faizerumar", "tooltipString": "open_website", "faIcon": "fa-brands fa-medium"}

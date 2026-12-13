@@ -26,8 +26,8 @@
                     "img": "images/pictures/kfhi2.jpg",
                     "faIcon": "fa-solid fa-code",
                     "faIconColors": {"bg": "#111", "fill": "#EEE"},
-                    "dateStart": {"year": 2022, "month": 12},
-                    "dateEnd": {"now": true},
+                    "dateStart": {"year": 2026, "month": 1},
+                    "dateEnd": {"year": 2026, "month": 3},
                     "locales": {
                         "en": {
                             "title": "{{Survey}} Enumerator",
@@ -102,7 +102,7 @@
                             "title": "{{Fullstack}} Developer Intern",
                             "province": "Badulla",
                             "country": "Sri Lanka",
-                            "institution": "Korean Friends Of Hope - [[KFHI]] Sri Lanka (NGO) ",
+                            "institution": "Korean Friends Of Hope International - [[KFHI]] Sri Lanka (NGO) ",
                             "text": "Developed and maintained [[scalable Software systems]] for various organizational needs, including a child management system and a QR management system for events, ensuring efficient data handling and user-friendly interfaces.",
                             "list": [],
                             "listGroups": [
@@ -113,8 +113,8 @@
                                         "Created dashboards for each officers to manage their respective tasks",
                                         "Controlled and managed the Git repository for the system",
                                         "Hosted the system using paid hosting services and pushed the project folders and databases to the server",
-                                        "Managed Git version control and cPanel after deployment of the system",
-                                        "Built the system using Laravel, Visual Studio Code, and GitHub"
+                                        "Managed Git version control and cPanel after deployment of the system"
+                                        
                                     ]
                                 },
                                 {

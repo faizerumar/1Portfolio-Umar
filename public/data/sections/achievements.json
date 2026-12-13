@@ -93,6 +93,7 @@
                         "en": {
                             "title": " {{Python}} for Beginners",
                             "text": "University of Moratuwa<br> <b> Credentials ID: gGXCiG0kAf </b>"
+                           
                         }
                     }
                 },
@@ -100,13 +101,13 @@
                     "id": 6,
                     "img": "images/pictures/learn.png",
                     "faIcon": "fa-brands fa-AI",
-                    "faIconColors": {"bg": "#007396", "fill": "#EEE"},
+                    "faIconColors": {"bg": "#ffffff", "fill": "#EEE"},
                     "date": {"year": 2023, "month": 11},
                     "link": {"href": "https://www.linkedin.com/in/faizer-umar ", "tooltipString": "see_certification"},
                     "locales": {
                         "en": {
                             "title": "{{Artificial Intelligence}} Fundamentals",
-                            "text": "Lanka Education and Research Network <b>(LEARN)</b> <br>This program is funded by AVPN through the Al Opportunity Fund: Asia Pacific, and supported by Google.org, the Asian Development Bank, and the Bill & Melinda Gates Foundation."
+                            "text": "Lanka Education and Research Network <b>(LEARN)</b> <br>Funded by AVPN through the Al Opportunity Fund: Asia Pacific, and supported by Google.org, the Asian Development Bank, and the Bill & Melinda Gates Foundation."
                         }
                     }
                 }

@@ -287,21 +287,7 @@
                         }
                     }
                 },
-                {
-                    "id": 8,
-                    "img": "",
-                    "faIcon": "fa-brands fa-java",
-                    "faIconColors": {"bg": "", "fill": "#326CE5"},
-                    "date": {"year": 2026, "month": 7},
-                    "percentage": 60,
-                    "locales": {
-                        "en": {
-                            "title": "Java",
-                            "text": "Strong understanding of Java and its ecosystem.",
-                            "level": ""
-                        }
-                    }
-                },
+               
                 {
                     "id": 9,
                     "img": "",
@@ -499,15 +485,21 @@
                             "title": "Bootstrap 5+",
                             "text": "Good understanding of Bootstrap for responsive design.",
                             "level": ""
-                        },
-                        "es": {
-                            "text": "Buena comprensión de Bootstrap para diseño receptivo."
-                        },
-                        "fr": {
-                            "text": "Bonne compréhension de Bootstrap pour le design réactif."
-                        },
-                        "ko": {
-                            "text": "반응형 디자인을 위한 Bootstrap에 대한 좋은 이해."
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "img": "",
+                    "faIcon": "fa-brands fa-tailwind",
+                    "faIconColors": {"bg": "", "fill": "#61DAFB", "fillLight": "#317385"},
+                    "date": {"year": 2025, "month": 6},
+                    "percentage": 75,
+                    "locales": {
+                        "en": {
+                            "title": "Tailwind CSS",
+                            "text": "Complete understanding of React for building modern web applications.",
+                            "level": ""
                         }
                     }
                 }
@@ -570,7 +562,7 @@
                     "percentage": null,
                     "locales": {
                         "en": {
-                            "title": "Tamil",
+                            "title": "Sri Lankan Tamil",
                             "text": "Intermediate proficiency in Tamil language; I can hold conversations and understand written text.",
                             "level": "Intermediate"
                         }

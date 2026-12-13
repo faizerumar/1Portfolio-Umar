@@ -87,6 +87,18 @@
                 },
                 {
                     "id": 4,
+                    "faIcon": "fa-brands fa-github",
+                    "faIconColors": { "bg": "", "fill": "" },
+                    "label": "faizerumar",
+                    "link": {"href": " https://github.com/faizerumar", "tooltipString": "open_website"},
+                    "copyToClipboardButton": true,
+                    "locales": {
+                        "en": {"title": "GitHub"},
+                        "ko": {"title": "깃허브"}
+                    }
+                },
+                {
+                    "id": 5,
                     "faIcon": "fa-brands fa-facebook",
                     "faIconColors": { "bg": "", "fill": "" },
                     "label": "Umar Faizer",
@@ -98,7 +110,7 @@
                     }
                 },
                 {
-                    "id": 5,
+                    "id": 6,
                     "faIcon": "fa-brands fa-instagram",
                     "faIconColors": { "bg": "", "fill": "" },
                     "label": "@umar_faizer",
@@ -110,7 +122,7 @@
                     }
                 },
                 {
-                    "id": 6,
+                    "id": 7,
                     "faIcon": "fa-brands fa-whatsapp",
                     "faIconColors": { "bg": "", "fill": "" },
                     "label": "+94 78 571 0077",

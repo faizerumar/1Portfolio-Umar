@@ -55,7 +55,7 @@
                     "dateEnd": {"now": true},
                     "locales": {
                         "en": {
-                            "title": "{{WordPress}} Developer",
+                            "title": "{{WordPress}} Website Developer",
                             "province": "Badulla",
                             "country": "Sri Lanka",
                             "institution": "Self Employed",
@@ -103,7 +103,7 @@
                             "province": "Badulla",
                             "country": "Sri Lanka",
                             "institution": "Korean Friends Of Hope International - [[KFHI]] Sri Lanka (NGO) ",
-                            "text": "Developed and maintained [[scalable Software systems]] for various organizational needs, including a child management system and a QR management system for events, ensuring efficient data handling and user-friendly interfaces.",
+                            "text": "Developed and maintaining [[scalable Software systems]] for various organizational needs, including a child management system and a QR management system for events, ensuring efficient data handling and user-friendly interfaces.",
                             "list": [],
                             "listGroups": [
                                 {
@@ -121,7 +121,7 @@
                                     "title": "2. KFHI QR Management System",
                                     "list": [
                                         "Built a QR management system for the organization's volleyball tournament",
-                                        "Used QR codes to mark attendance and distribute lunch and refreshments",
+                                        "Generated & printed bulk QR codes to mark attendance and distribute lunch and refreshments",
                                         "Managed meal and refreshment records for players and their guardians"
                                     ]
                                 }

@@ -227,7 +227,7 @@
                     "locales": {
                         "en": {
                             "title": "Live Weather App",
-                            "text": "A <b>web application</b> that provides real-time weather information and forecasts.",
+                            "text": "A <b>web application</b> that provides real-time weather information and forecasts across the cities around the world. Built using <b>React</b> and <b>Tailwind CSS</b>, this app fetches data from the <b>OpenWeatherMap API</b> to deliver accurate and up-to-date weather conditions, including temperature, humidity, wind speed, and more.",
                             "tags": ["Web Development", "Weather", "API Integration"]
                         }
                     }
@@ -260,8 +260,33 @@
                             "tags": ["Laravel", "MySQL","PHP 8.2", "Tailwind CSS 4 and Vite", "JavaScript","Maatwebsite/Laravel Excel for Excel","DomPDF for division QR PDF generation", "BaconQrCode for SVG QR-code generation" ]
                         }
                     }
+                },
+                {
+                    "id": 8,
+                    "categoryId": "category_web",
+                    "img": "images/pictures/kfhi2.jpg",
+                    "faIcon": "",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "preview": {
+                        "links": [
+                            {"href": "https://github.com/faizerumar/KFHI-CMS.git", "tooltipString": "Open_Repository", "faIcon": "fa-solid fa-link"}
+                        ],
+                        "screenshots": [
+                            "images/pictures/cms1.png",
+                            "images/pictures/cms2.png",
+                            "images/pictures/cms3.png",
+                            "images/pictures/cms4.png"
+                        ],
+                        "screenshotsAspectRatio": "16:9"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "KFHI Children Management System",
+                            "text": "A <b>Role based Child management system</b> built by the Laravel php and Mysql.<br> This system allows the organization to manage children data, including personal information, It also provides features for tracking attendance, generating reports,QR codes and managing staff and volunteers. <b> And im still working on this project</b>.",
+                            "tags": ["Laravel", "MySQL","PHP 8.2", "Tailwind CSS 4 and Vite", "JavaScript","Maatwebsite/Laravel Excel for Excel","DomPDF for division QR PDF generation", "BaconQrCode for SVG QR-code generation" ]
+                        }
+                    }
                 }
-
 
             ]
         }

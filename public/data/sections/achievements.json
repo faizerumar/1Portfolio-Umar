@@ -33,7 +33,7 @@
                     "locales": {
                         "en": {
                             "title": "Certificate in {{web designing }} ",
-                            "text": "Zonal ICT Center"
+                            "text": "Zonal ICT Center <br> Badulla - Sri Lanka"
                         }
                     }
                 },
@@ -48,7 +48,7 @@
                     "locales": {
                         "en": {
                             "title": " Certificate in {{Graphic Design & Animation }} ",
-                            "text": "Zonal ICT Center"
+                            "text": "Zonal ICT Center <br> Badulla - Sri Lanka"
                         }
                     }
                 },
@@ -101,13 +101,13 @@
                     "id": 6,
                     "img": "images/pictures/learn.png",
                     "faIcon": "fa-brands fa-AI",
-                    "faIconColors": {"bg": "#ffffff", "fill": "#EEE"},
-                    "date": {"year": 2023, "month": 11},
+                    "faIconColors": {"bg": "#000000", "fill": "#EEE"},
+                    "date": {"year": 2026, "month": 10},
                     "link": {"href": "https://www.linkedin.com/in/faizer-umar ", "tooltipString": "see_certification"},
                     "locales": {
                         "en": {
                             "title": "{{Artificial Intelligence}} Fundamentals",
-                            "text": "Lanka Education and Research Network <b>(LEARN)</b> <br>Funded by AVPN through the Al Opportunity Fund: Asia Pacific, and supported by Google.org, the Asian Development Bank, and the Bill & Melinda Gates Foundation."
+                            "text": "Lanka Education and Research Network <b>(LEARN)</b> <br> Asia Pacific - Google.org - the Asian Development Bank - Bill & Melinda Gates Foundation."
                         }
                     }
                 }

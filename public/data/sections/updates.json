@@ -193,7 +193,7 @@
                             "province": "Uva Province",
                             "country": "SriLanka",
                             "institution": "KFHI Sri Lanka",
-                            "text": "I am currently working as a <b>Fullstack Developer Intern</b> at KFHI Sri Lanka, where I am gaining valuable experience in developing and maintaining web applications. This internship allows me to apply my skills in a real-world setting and contribute to meaningful projects that have a positive impact on the community.",
+                            "text": "I am currently working as a <b>Fullstack Developer Intern</b> at KFHI Sri Lanka, where I am gaining valuable experience in developing and maintaining web applications. This internship allows me to apply my skills in a real-world setting and contribute to meaningful projects that have a positive impact on the community.<br><br> Besides the IT Related tasks, I am also involved in other activities such as<br> <b>organizing & engaging in events in social services</b> and also<br> <b>Teaching, training and show guidance about new technological opportunities and AL intelligance to teachers, Farmers, students </b> and more,<br> which provide me with a well-rounded experience and help me develop a diverse skill set.",
                             "list": ["check out my GitHub profile for the latest project updates i've done during this internship period."]
                         }
                     }
@@ -202,7 +202,7 @@
                 
                 {
                     "id": 3,
-                    "date ": {"year": 2026, "month": 9},
+                     "date": {"year": 2026,"month": 8},
                     "preview": {
                         "links": [
                             {"href": " https://github.com/faizerumar", "tooltipString": "open_website", "faIcon": "fa-brands fa-medium"}
@@ -213,7 +213,7 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "Working on new {{Software Engineering}} based {{Projects}}",
+                            "title": "Working on new {{Software Engineering}} based Projects",
                             "province": "Uva Province",
                             "country": "SriLanka",
                             "institution": "",

@@ -240,7 +240,7 @@
                     "faIconColors": {"bg": "", "fill": ""},
                     "preview": {
                         "links": [
-                            {"href": "https://github.com/faizerumar/QR-Scanning-and-Activity-Management-system.git", "tooltipString": "Open_Repository", "faIcon": "fa-solid fa-link"}
+                            {"href": "https://github.com/faizerumar/QR-Scanning-and-Activity-Management-system.git", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"}
                         ],
                         "screenshots": [
                             "images/pictures/volley1.png",
@@ -269,7 +269,7 @@
                     "faIconColors": {"bg": "", "fill": ""},
                     "preview": {
                         "links": [
-                            {"href": "https://github.com/faizerumar/KFHI-CMS.git", "tooltipString": "Open_Repository", "faIcon": "fa-solid fa-link"}
+                            {"href": "https://github.com/faizerumar/KFHI-CMS.git","tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"}
                         ],
                         "screenshots": [
                             "images/pictures/cms1.png",

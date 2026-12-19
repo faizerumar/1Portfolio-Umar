@@ -69,7 +69,7 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "Smart Inventory management system",
+                            "title": "AURA INV<br> Smart Inventory management system",
                             "text": "<b>An AI-powered</b>, enterprise-grade Java web application designed to automate stock management, streamline supply chains, and optimize warehouse operations. Built natively using <b>Apache NetBeans</b>, this system provides real-time tracking, automated reorder triggers, and smart insights to eliminate stockouts and overstocking.",
                             "tags": ["Java (Servlets, JSP)", "HTML5, CSS3, JavaScript", "MySQL"]
                         }
@@ -100,7 +100,7 @@
                     "locales": {
                         "en": {
                             "title": "CookBook",
-                            "text": "A cross-platform beautiful, interactive <b>Flutter recipe application</b> that allows you to discover, create, and save delicious recipes! With a user-friendly interface and seamless navigation, <b>CookBook</b> makes it easy to explore a wide variety of dishes, from appetizers to desserts. Whether you're a seasoned chef or a cooking enthusiast, this app provides step-by-step instructions, ingredient lists, and helpful tips to enhance your culinary experience.",
+                            "text": "A cross-platform beautiful, interactive <b>Flutter recipe Mobile Application</b> that allows you to discover, create, and save delicious recipes! With a user-friendly interface and seamless navigation, <b>CookBook</b> makes it easy to explore a wide variety of dishes, from appetizers to desserts. Whether you're a seasoned chef or a cooking enthusiast, this app provides step-by-step instructions, ingredient lists, and helpful tips to enhance your culinary experience.",
                             "tags": ["Flutter", "Dart", "TheMealDB", "Android Studio"]
                         }
                     }
@@ -129,8 +129,8 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "Expense & Income Tracker webapp",
-                            "text": "<b>ExpenseFlow</b> is a clean, simple, and premium personal finance dashboard built using Python (Flask) on the backend and HTML, CSS, and Vanilla JavaScript on the frontend. It uses a MySQL database to securely store users, incomes, and expenses.",
+                            "title": "Expense Flow",
+                            "text": "<b>ExpenseFlow</b> is a <b>web application</b> that has a clean, simple, and premium personal finance dashboard which manages expences and incomes of an individual that built using Python (Flask) on the backend and HTML, CSS, and Vanilla JavaScript on the frontend. It uses a MySQL database to securely store users, incomes, and expenses.",
                             "tags": ["Python", "flask", "HTML5, CSS3,Vanilla JavaScript"]
                         }
                     }
@@ -155,7 +155,7 @@
                     "locales": {
                         "en": {
                             "title": "CPU scheduling simulator",
-                            "text": "An interactive web application built with <b>TypeScript, React, and Tailwind CSS</b> that simulates and visualizes CPU scheduling algorithms. Users can enter process data and compare ( FCFS, SJF ) through animated <b>Gantt charts</b> and performance metrics like Waiting Time and Turnaround Time. ",
+                            "text": "An interactive <b>web application</b> built with <b>TypeScript, React, and Tailwind CSS</b> that simulates and visualizes CPU scheduling algorithms. Users can enter process data and compare ( FCFS, SJF ) through animated <b>Gantt charts</b> and performance metrics like Waiting Time and Turnaround Time. ",
                             "tags": ["TypeScript", "React", "Tailwind CSS"]
                         }
                     }
@@ -226,9 +226,9 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "Live Weather App",
+                            "title": "Live Weather",
                             "text": "A <b>web application</b> that provides real-time weather information and forecasts across the cities around the world. Built using <b>React</b> and <b>Tailwind CSS</b>, this app fetches data from the <b>OpenWeatherMap API</b> to deliver accurate and up-to-date weather conditions, including temperature, humidity, wind speed, and more.",
-                            "tags": ["Web Development", "Weather", "API Integration"]
+                            "tags": ["React","Tailwind CSS 4 and Vite","Web Development", "Weather", "API Integration"]
                         }
                     }
                 },
@@ -255,8 +255,8 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "Volleyball QR and Activity Mangement system",
-                            "text": "A <b>QR management system</b> built by the <b>Laravel php</b> and <b>Mysql</b>.",
+                            "title": "QR and Activity Mangement system",
+                            "text": "A <b>QR management system</b> built by the <b>Laravel php</b> and <b>Mysql</b> for a volleyball tournament to mark <b>attendance</b>, <b>refreshments</b> and <b>lunch</b> .",
                             "tags": ["Laravel", "MySQL","PHP 8.2", "Tailwind CSS 4 and Vite", "JavaScript","Maatwebsite/Laravel Excel for Excel","DomPDF for division QR PDF generation", "BaconQrCode for SVG QR-code generation" ]
                         }
                     }
@@ -281,7 +281,7 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "KFHI Children Management System",
+                            "title": "KFHI Child Management System",
                             "text": "A <b>Role based Child management system</b> built by the Laravel php and Mysql.<br> This system allows the organization to manage children data, including personal information, It also provides features for tracking attendance, generating reports,QR codes and managing staff and volunteers. <b> And im still working on this project</b>.",
                             "tags": ["Laravel", "MySQL","PHP 8.2", "Tailwind CSS 4 and Vite", "JavaScript","Maatwebsite/Laravel Excel for Excel","DomPDF for division QR PDF generation", "BaconQrCode for SVG QR-code generation" ]
                         }

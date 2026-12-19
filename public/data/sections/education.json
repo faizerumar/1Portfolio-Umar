@@ -34,11 +34,11 @@
                             "province": "",
                             "country": "Sri Lanka",
                             "institution": "Dharmadutha college, Badulla",
-                            "text": "Passed <b>Ordinary level Examinations in 2019</b> and <b>Advanced level Examinations in 2022</b> by Commerce stream with the following subjects:",
+                            "text": "Passed <b>Ordinary level Examinations</b> in 2019.<br>Passed <b>Advanced level Examinations</b> in 2022 in Commerce stream with the following subjects:",
                             "list": [
                                 "Accounts",
                                 "Business Studies",
-                                "Information Technology"            
+                                "Information & communication Technology"            
                             ]
                                  
                         }
@@ -57,18 +57,33 @@
                             "province": "Badulla",
                             "country": "Sri Lanka",
                             "institution": "Sri Lanka Institute of Advanced Technological Education (SLIATE)",
-                            "text": "Successfully completed the <b>HND in Information Technology</b> with a <b>GPA</b> of <b>3.81</b> ( upto 3rd semester & waiting for 4th sem results ), now I'm in the training period of 6 months(Internship).<br> From the academic years I gained real-world applications biulding & programming skills ,<br>Mainly based in:",
-                            "list": [
-                                "Software Development",
-                                "Web Development",
-                                "Mobile Development",
-                                "Database Management",
-                                "System Administration",                       
-                                "Innovative AI research",
-                                "Developing applications "
+                            "textgroups":[
+                                {
+                                    "text":"Successfully completed the <b>HND in Information Technology</b> with a <b>GPA</b> of <b>3.89</b>, now I'm in the training period of 6 months(Internship).<br> From the academic years I gained real-world applications biulding & programming skills ,<br>Mainly based in:",
+                                    "list": [
+                                        "Software Development",
+                                        "Web Development",
+                                        "Mobile Development",
+                                        "Database Management",
+                                        "System Administration",
+                                        "Innovative AI research",
+                                        "Developing applications "
+                                    ]
+                                },
+                                {
+                                    "text": "Achieved an overall GPA of <b>3.89</b> across all four semesters of the HNDIT program at SLIATE:",
+                                    "list": [
+                                        "1st Year, 1st Semester — GPA: <b>3.86</b> (5 A, 1 B+)",
+                                        "1st Year, 2nd Semester — GPA: <b>3.54</b> (2 A+, 4 A, 1 A-, 1 C)",
+                                        "2nd Year, 1st Semester — GPA: <b>4.00</b> (3 A+, 4 A)",
+                                        "2nd Year, 2nd Semester — GPA: <b>4.00</b> (2 A+, 5 A)"
+                                    ]
+                                }
                             ],
+
+
                             "tags": [
-                                "Deep Learning", "Computer Vision", "AI Research", "Data Structures & Algorithms", "Software Development", "Database Management", "System Administration"
+                                "Deep Learning", "Computer Vision", "AI Research", "Data Structures & Algorithms", "Software Development", "Database Management", "System Administration", "statistics for IT","Computer and Network Security","Web Development","Mobile application Development", "enterprise architecture"
                             ]
                         
                         }

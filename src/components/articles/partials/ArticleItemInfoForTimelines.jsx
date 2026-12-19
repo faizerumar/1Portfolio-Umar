@@ -125,14 +125,14 @@ function ArticleItemInfoForTimelinesBody({ itemWrapper, className = "" }) {
             <div className={`article-timeline-item-info-for-timelines-body-text ${textClass}`}
                  dangerouslySetInnerHTML={{__html: itemWrapper.locales.text}}/>
 
-            {itemWrapper.locales.listGroups && itemWrapper.locales.listGroups.length > 0 ? (
+            {itemWrapper.locales.textGroups && itemWrapper.locales.textGroups.length > 0 ? (
                 <div className={`article-timeline-item-info-for-timelines-body-list-groups ${textClass}`}>
-                    {itemWrapper.locales.listGroups.map((group, groupKey) => (
+                    {itemWrapper.locales.textGroups.map((group, groupKey) => (
                         <div className={`article-timeline-item-info-for-timelines-body-list-group`}
                              key={groupKey}>
-                            {group.title && (
-                                <h6 className={`article-timeline-item-info-for-timelines-body-list-group-title`}
-                                    dangerouslySetInnerHTML={{__html: group.title}}/>
+                            {group.text && (
+                                <div className={`article-timeline-item-info-for-timelines-body-list-group-text ${textClass}`}
+                                     dangerouslySetInnerHTML={{__html: group.text}}/>
                             )}
                             {group.list.length > 0 && (
                                 <ul className={`article-timeline-item-info-for-timelines-body-list list-mobile-small-padding`}>

@@ -6,6 +6,7 @@ import ArticleContactForm from "/src/components/articles/ArticleContactForm.jsx"
 import ArticleFacts from "/src/components/articles/ArticleFacts.jsx"
 import ArticleInfoList from "/src/components/articles/ArticleInfoList.jsx"
 import ArticleInlineList from "/src/components/articles/ArticleInlineList.jsx"
+import ArticleMap from "/src/components/articles/ArticleMap.jsx"
 import ArticleNotFound from "/src/components/articles/ArticleNotFound.jsx"
 import ArticlePortfolio from "/src/components/articles/ArticlePortfolio.jsx"
 import ArticleStack from "/src/components/articles/ArticleStack.jsx"
@@ -37,6 +38,7 @@ SectionBody.ARTICLES = {
     ArticleFacts,
     ArticleInfoList,
     ArticleInlineList,
+    ArticleMap,
     ArticleNotFound,
     ArticlePortfolio,
     ArticleSkills,

@@ -1,0 +1,27 @@
+@import "/src/styles/extend.scss";
+
+article.article-map {
+    figure.article-map-figure {
+        position: relative;
+        width: 100%;
+        height: 250px;
+        margin: 0 0 30px;
+        border: 1px solid var(--jet, var(--theme-texts-12));
+        border-radius: 9px;
+        border-color: rgb(255, 0, 0);
+        overflow: hidden;
+
+        @include media-breakpoint-up(md) {
+            height: 380px;
+            border-radius: 9px;
+        }
+    }
+
+    iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 0;
+        filter: grayscale(1) invert(1);
+    }
+}

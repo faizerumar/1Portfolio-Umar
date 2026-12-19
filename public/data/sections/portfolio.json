@@ -69,8 +69,8 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "AURA INV<br> Smart Inventory management system",
-                            "text": "<b>An AI-powered</b>, enterprise-grade Java web application designed to automate stock management, streamline supply chains, and optimize warehouse operations. Built natively using <b>Apache NetBeans</b>, this system provides real-time tracking, automated reorder triggers, and smart insights to eliminate stockouts and overstocking.",
+                            "title": "AURA INV",
+                            "text": "Smart Inventory management system </br><bR><b>An AI-powered</b>, enterprise-grade Java web application designed to automate stock management, streamline supply chains, and optimize warehouse operations. Built natively using <b>Apache NetBeans</b>, this system provides real-time tracking, automated reorder triggers, and smart insights to eliminate stockouts and overstocking.",
                             "tags": ["Java (Servlets, JSP)", "HTML5, CSS3, JavaScript", "MySQL"]
                         }
                     }

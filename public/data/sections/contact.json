@@ -12,6 +12,19 @@
 
     "articles": [
         {
+            "id": 0,
+            "component": "ArticleMap",
+            "locales": {},
+            "items": [
+                {
+                    "id": 1,
+                    "link": {
+                        "href": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63371.21836108567!2d81.0280748!3d6.9934132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae4696584b3571b%3A0x1c2c8c8c8c8c8c8c!2sBadulla%2C%20Uva%20Province%2C%20Sri%20Lanka!5e0!3m2!1sen!2slk!4v1647608789441!5m2!1sen!2slk"
+                    }
+                }
+            ]
+        },
+        {
             "id": 1,
             "component": "ArticleInfoList",
             "settings": {
